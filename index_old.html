@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vinoth.V | Creative Developer Portfolio</title>
+    <meta name="description"
+        content="Portfolio of Vinoth, a Creative Developer specializing in high-end web experiences and outstanding animations.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <div id="custom-cursor"></div>
+    <div class="bg-gradient"></div>
+
+    <header>
+        <nav>
+            <div class="logo">WAY TO DREAM<span>.</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="reveal-text">Hello, I'm</h2>
+                <h1 class="glitch" data-text="Vinoth.V">Vinoth.V</h1>
+                <p class="hero-subtitle">Web Developer | Graphic Designer | Canva | <span>Vibe Coding</span></p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn primary">View My Work</a>
+                    <a href="#contact" class="btn secondary">Lets Talk</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="blob"></div>
+            </div>
+            <div class="scroll-indicator">
+                <span>SCROLL TO DISCOVER</span>
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <section id="about" class="about section-reveal">
+            <div class="container">
+                <div class="section-title">
+                    <span>01</span>
+                    <h2>About Me</h2>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p>I am a passionate developer and designer dedicated to building modern web applications and
+                            creative digital designs. Skilled in Python, React, HTML, CSS, and Flask.</p>
+                        <div class="skills-tags">
+                            <span>Python</span>
+                            <span>React</span>
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Flask</span>
+                            <span>Canva</span>
+                            <span>Vibe Coding</span>
+                            <span>PHP</span>
+                            <span>MySQL</span>
+                            <span>MangoDB</span>
+                        </div>
+                        <div class="stats">
+                            <div class="stat-item">
+                                <h3>5+</h3>
+                                <p>Years Experience</p>
+                            </div>
+                            <div class="stat-item">
+                                <h3>50+</h3>
+                                <p>Projects Completed</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="glass-card">
+                            <img src="about-img.png" alt="About Me" id="about-placeholder">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <div class="section-header">
+                    <div class="section-title">
+                        <span>02</span>
+                        <h2>Selected Projects</h2>
+                    </div>
+                    <p>A collection of some of my favorite work.</p>
+                </div>
+                <div class="project-grid">
+                    <div class="project-card reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="project1.png" alt="Project 1" id="p1-img">
+                            <div class="project-overlay">
+                                <a href="javascript:void(0)" class="view-btn hrms-trigger">Over view</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>HRMS Portal</h3>
+                            <p>Management System / College</p>
+                        </div>
+                    </div>
+                    <div class="project-card reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="project2.png" alt="Project 2" id="p2-img">
+                            <div class="project-overlay">
+                                <a href="javascript:void(0)" class="view-btn healthcare-trigger">Over View </a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>HealthCare+ Portal</h3>
+                            <p>Online Medical Consultation / Patient Care</p>
+                        </div>
+                    </div>
+                    <div class="project-card reveal-up">
+                        <div class="project-img-wrapper">
+                            <img src="project3.png" alt="Project 3" id="p3-img">
+                            <div class="project-overlay">
+                                <a href="javascript:void(0)" class="view-btn face-trigger">Over view</a>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <h3>FaceAttend System</h3>
+                            <p>Live Facial Recognition / Professional Attendance</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <div class="glass-container">
+                    <div class="contact-header">
+                        <h2>Ready to start a project?</h2>
+                        <p>Let's create something together that stands out.</p>
+                    </div>
+                    <form id="contact-form" action="https://formsubmit.co/vinothvelmurugan22@gmail.com" method="POST">
+                        <!-- Disables captcha for smoother AJAX experience -->
+                        <input type="hidden" name="_captcha" value="false">
+                        <div class="form-row">
+                            <div class="input-group">
+                                <input type="text" id="name" name="name" required placeholder=" ">
+                                <label for="name">Name</label>
+                            </div>
+                            <div class="input-group">
+                                <input type="email" id="email" name="email" required placeholder=" ">
+                                <label for="email">Email</label>
+                            </div>
+                        </div>
+                        <div class="input-group">
+                            <textarea id="message" name="message" required placeholder=" "></textarea>
+                            <label for="message">Message</label>
+                        </div>
+                        <button type="submit" class="btn primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">V<span>.</span></div>
+                <p>&copy; 2026 Vinoth V. Built with &hearts;</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div id="face-modal" class="modal">
+        <div class="modal-content glass-container">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h1>FaceAttend System Overview</h1>
+                <p class="modal-description">A professional-grade attendance management system powered by real-time
+                    facial recognition technology.</p>
+
+                <div class="dashboard-gallery">
+                    <div class="screenshot-container">
+                        <h3>Live Recognition Hub</h3>
+                        <div class="mock-screenshot"
+                            style="background: var(--bg-darker); height: 400px; border-radius: 15px; display: flex; align-items: center; justify-content: center; border: 1px solid var(--glass-border);">
+                            <div style="text-align: center;">
+                                <i data-lucide="scan-face"
+                                    style="color: var(--primary); width: 80px; height: 80px;"></i>
+                                <h4 style="margin-top: 2rem; color: var(--text-dim);">Live AI Recognition Active</h4>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hrms-features">
+                    <h2>Advanced AI Features</h2>
+                    <ul class="feature-bullets">
+                        <li><strong>Live Recognition:</strong> Real-time facial scan and identification using
+                            high-performance AI models.</li>
+                        <li><strong>Automated Logging:</strong> Contactless attendance marking with smart proximity
+                            detection.</li>
+                        <li><strong>Secure Registration:</strong> Encrypted biometric descriptor storage for user
+                            privacy and security.</li>
+                        <li><strong>Detailed Records:</strong> Comprehensive logs and reporting dashboards for data
+                            analysis.</li>
+                        <li><strong>Cross-Platform:</strong> Responsive interface optimized for both desktop and mobile
+                            attendance kiosks.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="healthcare-modal" class="modal">
+        <div class="modal-content glass-container">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h1>HealthCare+ Application Overview</h1>
+                <p class="modal-description">A modern online medical consultation system designed to connect patients
+                    with specialists seamlessly.</p>
+
+                <div class="dashboard-gallery">
+                    <div class="screenshot-container">
+                        <h3>Patient Control Hub</h3>
+                        <img src="healthcare_dashboard.png" alt="HealthCare Dashboard">
+                    </div>
+                </div>
+
+                <div class="hrms-features">
+                    <h2>Core Functionality</h2>
+                    <ul class="feature-bullets">
+                        <li><strong>Secure Consultations:</strong> Real-time messaging and tele-health integration for
+                            patients.</li>
+                        <li><strong>Digital Health Records:</strong> Securely stored patient history and medical reports
+                            accessible only to authorized roles.</li>
+                        <li><strong>Smart Scheduling:</strong> Appointment booking with specialist doctors across
+                            departments.</li>
+                        <li><strong>Profile Management:</strong> Detailed accounts for both Patients and Doctors.</li>
+                        <li><strong>Prescription Tracking:</strong> Access digital prescriptions and health history
+                            anytime.</li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <div id="hrms-modal" class="modal">
+        <div class="modal-content glass-container">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h1>HRMS Dashboard Overview</h1>
+                <p class="modal-description">A high-performance, role-based Human Resource Management System built for
+                    streamlined college administration.</p>
+
+                <div class="dashboard-gallery">
+                    <div class="screenshot-container">
+                        <h3>Admin Control Center</h3>
+                        <img src="hrms_dashboard.png" alt="HRMS Admin Dashboard">
+                    </div>
+                    <div class="screenshot-grid">
+                        <div class="screenshot-item">
+                            <h4>Staff Management</h4>
+                            <img src="hrms_staff.png" alt="HRMS Staff Management">
+                        </div>
+                        <div class="screenshot-item">
+                            <h4>Attendance Tracking</h4>
+                            <img src="hrms_attendance.png" alt="HRMS Attendance">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="hrms-features">
+                    <h2>Advanced Capabilities</h2>
+                    <ul class="feature-bullets">
+                        <li><strong>Multi-Role Ecosystem:</strong> Specialized dashboards for Admin, Principal, HODs,
+                            and Staff.</li>
+                        <li><strong>Analytical Intelligence:</strong> Real-time statistics for staff distribution and
+                            attendance percentages.</li>
+                        <li><strong>Payroll Automation:</strong> Complete payroll processing with automated payslip
+                            generation.</li>
+                        <li><strong>Presence Monitoring:</strong> Daily attendance logging with department-wise
+                            reporting and filters.</li>
+                        <li><strong>Governance Tools:</strong> Digital circulars and notice boards for campus-wide
+                            communication.</li>
+                        <li><strong>Secure Framework:</strong> CSRF protection, secure password hashing, and role-based
+                            access control (RBAC).</li>
+                    </ul>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
